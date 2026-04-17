@@ -1,0 +1,32 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#d4ceaf;
+font-family:'Courier New', monospace;
+}
+
+.clock-container{
+text-align:center;
+padding:40px 60px;
+border-radius:15px;
+background:#000000;
+box-shadow:0 0 40px #edff88;
+}
+
+#time{
+font-size:70px;
+color:#eeff04;
+text-shadow:0 0 20px #ffffff;
+}
+
+#date{
+margin-top:10px;
+font-size:28px;
+color:#d9ff00;
+text-shadow:0 0 20px #ffffff;
+}
+
+
